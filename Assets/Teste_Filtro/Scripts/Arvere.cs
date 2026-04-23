@@ -15,7 +15,7 @@ public class Arvere : MonoBehaviour
        // timer = 0f;
         PainelDesafio.SetActive(true);
         PainelVitoria.SetActive(false);
-       
+        
     }
     private void Update()
     {
@@ -29,7 +29,7 @@ public class Arvere : MonoBehaviour
             PainelDesafio.SetActive(false);
             PainelVitoria.SetActive(true);
 
-            timer = 0f;
+            //timer = 0f;
             timerActive = true;
            
         } 

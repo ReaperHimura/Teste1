@@ -33,8 +33,8 @@ public class Camera1 : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Alpha1))
         {
-            sensX = 120;
-            sensY = 120;
+            sensX = 200;
+            sensY = 200;
             Debug.Log("1");
         }
         if (Input.GetKeyDown(KeyCode.Alpha2))

@@ -40,10 +40,11 @@ public class EscolheCor : MonoBehaviour
     [Tooltip("Preview automático da cor da tecla 3")]
     private Color previewCor3 = Color.yellow;
 
+    /*
     [Header("Opções")]
     [Tooltip("Cor de fallback quando o hexadecimal for inválido")]
     public Color corFallback = Color.magenta;
-    
+    */
     
 
     //Imagems para filtro daltonico 
@@ -98,8 +99,8 @@ public class EscolheCor : MonoBehaviour
         {
             AtivarSprite(Azul);
             AtivarSprite2(Azul2);
-            CorEscolhida.color = Color.blue;
-            Objetivo.color = Color.blue;
+            CorEscolhida.color = Color.yellow;
+            Objetivo.color = Color.yellow;
         }
     }
     void CorCubo2()
@@ -114,7 +115,7 @@ public class EscolheCor : MonoBehaviour
         {
             //AtivarSprite(Azul3);
             AtivarSprite3(Azul3);
-            cubo2.color = Color.blue;
+            cubo2.color = Color.yellow;
         }
         if (EscCor == 3)
         {
@@ -129,7 +130,7 @@ public class EscolheCor : MonoBehaviour
         {
             //AtivarSprite(Azul4);
             AtivarSprite4(Azul4);
-            cubo3.color = Color.blue;
+            cubo3.color = Color.yellow;
         }
         if (EscCor == 2)
         {

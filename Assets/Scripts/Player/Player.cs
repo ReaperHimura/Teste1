@@ -110,7 +110,7 @@ public class Player : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.Space) && estaNoChao == true)
         {
             GetComponent<Rigidbody>().AddForce(Vector3.up * forcaPulo, ForceMode.Impulse);
-            
+            estaNoChao = false;
         }                        
         if(estaNoChao == true)
         {
@@ -139,15 +139,16 @@ public class Player : MonoBehaviour
             teleporte.SalvarTP();
             teleporte.CarregarTP();
         }
-    }  
-    /*
-    private void OnCollisionEnter(Collision collision)
-    {
-        if(collision.gameObject.CompareTag("Parede"))
+
+        //Pulo
+        if (collision.gameObject.CompareTag("ChaoLoby"))
         {
             estaNoChao = true;
-            Debug.Log("True");
-        }      
+            // Debug.Log("True");
+        }
+        
     }  
-    */
+    
+   
+   
 }
