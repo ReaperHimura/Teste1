@@ -988,6 +988,7 @@ MonoBehaviour:
   player: {fileID: 7466398986740462759, guid: a66bd0433017e894d999c83c0ea7ab43, type: 3}
   PainelDesafio: {fileID: 8448622899451322384}
   PainelVitoria: {fileID: 6374176390578463454}
+  Paredes: {fileID: 0}
   timer: 0
 --- !u!54 &3315276317416497396
 Rigidbody:

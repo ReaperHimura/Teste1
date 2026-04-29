@@ -37,6 +37,8 @@ public class SpawnInimigo : MonoBehaviour
                // Debug.Log("Inimigo P1");
                 Contador++;
             }
+
+
             if (spawnCount == 3 && Contador == 1)
             {
                 Instantiate(Inimigo, P2.position, Quaternion.identity);

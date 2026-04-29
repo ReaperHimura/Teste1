@@ -1459,7 +1459,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1915884838}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9da4d1f30d9149841b3d1920e1af0f70, type: 3}
   m_Name: 
@@ -1512,7 +1512,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3628460967156715999, guid: a7a5df66ebb52544b9815a9c9cf46481, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 178.53
+      value: 38.45
       objectReference: {fileID: 0}
     - target: {fileID: 3628460967156715999, guid: a7a5df66ebb52544b9815a9c9cf46481, type: 3}
       propertyPath: m_LocalPosition.z

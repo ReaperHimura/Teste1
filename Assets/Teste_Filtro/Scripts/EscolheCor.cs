@@ -66,6 +66,11 @@ public class EscolheCor : MonoBehaviour
     public Image Azul4;
     public Image Vermelho4;
 
+    //Cubo4 é o 5
+    public Image Verde5;
+    public Image Azul5;
+    public Image Vermelho5;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -77,6 +82,7 @@ public class EscolheCor : MonoBehaviour
         DefineCor();
         CorCubo2();
         CorCubo3();
+        CorCubo4();
     }
     
     void DefineCor()
@@ -146,6 +152,28 @@ public class EscolheCor : MonoBehaviour
         }
 
     }
+    void CorCubo4()
+    {
+        if (EscCor == 1)
+        {
+            //AtivarSprite(Azul4);
+            AtivarSprite4(Azul5);
+            cubo3.color = Color.yellow;
+        }
+        if (EscCor == 2)
+        {
+            // AtivarSprite(Verde4);
+            AtivarSprite4(Verde5);
+            cubo3.color = Color.green;
+        }
+        if (EscCor == 3)
+        {
+            // AtivarSprite(Vermelho4);
+            AtivarSprite4(Vermelho5);
+            cubo3.color = Color.red;
+        }
+
+    }
     void AtivarSprite(Image spriteAtivo)
     {
         Verde.enabled = false;
@@ -177,6 +205,14 @@ public class EscolheCor : MonoBehaviour
         Verde4.enabled = false;
         Vermelho4.enabled = false;
         Azul4.enabled = false;
+
+        spriteAtivo.enabled = true;
+    }
+    void AtivarSprite5(Image spriteAtivo)
+    {
+        Verde5.enabled = false;
+        Vermelho5.enabled = false;
+        Azul5.enabled = false;
 
         spriteAtivo.enabled = true;
     }

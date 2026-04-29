@@ -37,6 +37,7 @@ public class Player : MonoBehaviour
    
     void Start()
     {
+        Chave = 0;
       //  DontDestroyOnLoad(this);
         rb = GetComponent<Rigidbody>();
         rb.freezeRotation = true;
