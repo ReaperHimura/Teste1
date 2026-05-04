@@ -43,8 +43,8 @@ public class Arvere : MonoBehaviour
         
         if (collision.gameObject.CompareTag("Player") && player.Chave == 2)
         {
-            SceneManager.LoadScene("Menu");
-            Debug.Log("Objetivo 2 concluido");
+            SceneManager.LoadScene("Fim");
+            Debug.Log("Objetivo 2 concluido"); 
             //timer += Time.deltaTime;
            
 

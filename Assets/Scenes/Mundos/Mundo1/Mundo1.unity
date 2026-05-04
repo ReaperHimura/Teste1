@@ -2044,6 +2044,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 844135b52b9d09c43980afc3a368f45a, type: 2}
+    - target: {fileID: 1468597801061266410, guid: 16cddbae46a61ef40856cb83a7262610, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2678571810374689415, guid: 16cddbae46a61ef40856cb83a7262610, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -2116,6 +2120,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 0.57
       objectReference: {fileID: 0}
+    - target: {fileID: 8628283907323413908, guid: 16cddbae46a61ef40856cb83a7262610, type: 3}
+      propertyPath: chaveItem
+      value: 
+      objectReference: {fileID: 354120827}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5823,7 +5831,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 354120827}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b828abaf21a27f94c8bb9be2825c663a, type: 3}
   m_Name: 
@@ -20711,7 +20719,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1156330896}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b828abaf21a27f94c8bb9be2825c663a, type: 3}
   m_Name: 
@@ -23284,7 +23292,6 @@ MonoBehaviour:
   AudioSource: {fileID: 0}
   chaveItem: {fileID: 0}
   objetivoTexto: {fileID: 0}
-  objetivoTexto2: {fileID: 0}
   timer: 0
 --- !u!114 &1257867744
 MonoBehaviour:
@@ -24934,7 +24941,7 @@ Transform:
   m_GameObject: {fileID: 1323492624}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 107.55832, y: 17.018, z: -56.071617}
+  m_LocalPosition: {x: -43.2, y: 17.018, z: -67.2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -28326,6 +28333,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: f569e255022fb514ea3bdf275a823aa2, type: 2}
+    - target: {fileID: 1468597801061266410, guid: 16cddbae46a61ef40856cb83a7262610, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2678571810374689415, guid: 16cddbae46a61ef40856cb83a7262610, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -29411,7 +29422,7 @@ GameObject:
   - component: {fileID: 1612845148}
   - component: {fileID: 1612845147}
   m_Layer: 5
-  m_Name: Texto_Objetivo (1)
+  m_Name: Texto_Objetivo_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29424,16 +29435,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1612845145}
-  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 3698.3442}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 2921}
   m_LocalScale: {x: 10.386665, y: 10.308824, z: 10.3088255}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2067872458}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 7616, y: 1616}
+  m_AnchoredPosition: {x: 2091, y: 664}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1612845147
@@ -31377,7 +31388,6 @@ MonoBehaviour:
   AudioSource: {fileID: 0}
   chaveItem: {fileID: 0}
   objetivoTexto: {fileID: 0}
-  objetivoTexto2: {fileID: 0}
   timer: 0
 --- !u!114 &1689069257
 MonoBehaviour:

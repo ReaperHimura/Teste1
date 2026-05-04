@@ -12,7 +12,7 @@ public class Chave : MonoBehaviour
    // public GameObject chaveItem2;
     //public GameObject objetivo;
     public GameObject objetivoTexto;
-    public GameObject objetivoTexto2;
+    //public GameObject objetivoTexto2;
    // public GameObject objetivoTexto3;
    // public GameObject objetivoTexto4;
     private float contadorAudio;
@@ -74,7 +74,7 @@ public class Chave : MonoBehaviour
             if (timer >= 5)
             {
               objetivoTexto.SetActive (false);
-              objetivoTexto2.SetActive(true);
+              //objetivoTexto2.SetActive(true);
               timerActive = false;
               contadorAudio = 0;
             }
